@@ -1,0 +1,73 @@
+﻿id,date,day_of_week,time_vn,group,home_code,home_team,away_code,away_team,status,home_score,away_score,date_iso,datetime_vn
+1,12/06/2026,Th 6,,Bảng A,MEX,Mexico,ZAF,Nam Phi,finished,2,0,2026-06-12,
+2,12/06/2026,Th 6,09:00,Bảng A,KOR,Hàn Quốc,CZE,Cộng hòa Séc,scheduled,,,2026-06-12,2026-06-12 09:00:00
+3,18/06/2026,Th 5,23:00,Bảng A,CZE,Cộng hòa Séc,ZAF,Nam Phi,scheduled,,,2026-06-18,2026-06-18 23:00:00
+4,19/06/2026,Th 6,08:00,Bảng A,MEX,Mexico,KOR,Hàn Quốc,scheduled,,,2026-06-19,2026-06-19 08:00:00
+5,25/06/2026,Th 5,08:00,Bảng A,ZAF,Nam Phi,KOR,Hàn Quốc,scheduled,,,2026-06-25,2026-06-25 08:00:00
+6,25/06/2026,Th 5,08:00,Bảng A,CZE,Cộng hòa Séc,MEX,Mexico,scheduled,,,2026-06-25,2026-06-25 08:00:00
+7,13/06/2026,Th 7,02:00,Bảng B,CAN,Canada,BIH,Bosnia Herze,scheduled,,,2026-06-13,2026-06-13 02:00:00
+8,14/06/2026,CN,02:00,Bảng B,QAT,Qatar,SUI,Thụy Sỹ,scheduled,,,2026-06-14,2026-06-14 02:00:00
+9,19/06/2026,Th 6,02:00,Bảng B,SUI,Thụy Sỹ,BIH,Bosnia Herze,scheduled,,,2026-06-19,2026-06-19 02:00:00
+10,19/06/2026,Th 6,05:00,Bảng B,CAN,Canada,QAT,Qatar,scheduled,,,2026-06-19,2026-06-19 05:00:00
+11,25/06/2026,Th 5,02:00,Bảng B,SUI,Thụy Sỹ,CAN,Canada,scheduled,,,2026-06-25,2026-06-25 02:00:00
+12,25/06/2026,Th 5,02:00,Bảng B,BIH,Bosnia Herze,QAT,Qatar,scheduled,,,2026-06-25,2026-06-25 02:00:00
+13,14/06/2026,CN,05:00,Bảng C,BRA,Brazil,MAR,Ma Rốc,scheduled,,,2026-06-14,2026-06-14 05:00:00
+14,14/06/2026,CN,08:00,Bảng C,HTI,Haiti,SCT,Scotland,scheduled,,,2026-06-14,2026-06-14 08:00:00
+15,20/06/2026,Th 7,05:00,Bảng C,SCT,Scotland,MAR,Ma Rốc,scheduled,,,2026-06-20,2026-06-20 05:00:00
+16,20/06/2026,Th 7,07:30,Bảng C,BRA,Brazil,HTI,Haiti,scheduled,,,2026-06-20,2026-06-20 07:30:00
+17,25/06/2026,Th 5,05:00,Bảng C,SCT,Scotland,BRA,Brazil,scheduled,,,2026-06-25,2026-06-25 05:00:00
+18,25/06/2026,Th 5,05:00,Bảng C,MAR,Ma Rốc,HTI,Haiti,scheduled,,,2026-06-25,2026-06-25 05:00:00
+19,13/06/2026,Th 7,08:00,Bảng D,USA,Mỹ,PRY,Paraguay,scheduled,,,2026-06-13,2026-06-13 08:00:00
+20,14/06/2026,CN,11:00,Bảng D,AUS,Australia,TUR,Thổ nhĩ kỳ,scheduled,,,2026-06-14,2026-06-14 11:00:00
+21,20/06/2026,Th 7,02:00,Bảng D,USA,Mỹ,AUS,Australia,scheduled,,,2026-06-20,2026-06-20 02:00:00
+22,20/06/2026,Th 7,10:00,Bảng D,TUR,Thổ nhĩ kỳ,PRY,Paraguay,scheduled,,,2026-06-20,2026-06-20 10:00:00
+23,26/06/2026,Th 6,09:00,Bảng D,PRY,Paraguay,AUS,Australia,scheduled,,,2026-06-26,2026-06-26 09:00:00
+24,26/06/2026,Th 6,09:00,Bảng D,TUR,Thổ nhĩ kỳ,USA,Mỹ,scheduled,,,2026-06-26,2026-06-26 09:00:00
+25,15/06/2026,Th 2,00:00,Bảng E,GER,Đức,CUW,Curacao,scheduled,,,2026-06-15,2026-06-15 00:00:00
+26,15/06/2026,Th 2,06:00,Bảng E,CIV,Bờ biển ngà,ECU,Ecuador,scheduled,,,2026-06-15,2026-06-15 06:00:00
+27,21/06/2026,CN,03:00,Bảng E,GER,Đức,CIV,Bờ biển ngà,scheduled,,,2026-06-21,2026-06-21 03:00:00
+28,21/06/2026,CN,07:00,Bảng E,ECU,Ecuador,CUW,Curacao,scheduled,,,2026-06-21,2026-06-21 07:00:00
+29,26/06/2026,Th 6,03:00,Bảng E,ECU,Ecuador,GER,Đức,scheduled,,,2026-06-26,2026-06-26 03:00:00
+30,26/06/2026,Th 6,03:00,Bảng E,CUW,Curacao,CIV,Bờ biển ngà,scheduled,,,2026-06-26,2026-06-26 03:00:00
+31,15/06/2026,Th 2,03:00,Bảng F,NLD,Hà Lan,JPN,Nhật Bản,scheduled,,,2026-06-15,2026-06-15 03:00:00
+32,15/06/2026,Th 2,09:00,Bảng F,SWE,Thụy Điển,TUN,Tunisia,scheduled,,,2026-06-15,2026-06-15 09:00:00
+33,21/06/2026,CN,00:00,Bảng F,NLD,Hà Lan,SWE,Thụy Điển,scheduled,,,2026-06-21,2026-06-21 00:00:00
+34,21/06/2026,CN,11:00,Bảng F,TUN,Tunisia,JPN,Nhật Bản,scheduled,,,2026-06-21,2026-06-21 11:00:00
+35,26/06/2026,Th 6,06:00,Bảng F,TUN,Tunisia,NLD,Hà Lan,scheduled,,,2026-06-26,2026-06-26 06:00:00
+36,26/06/2026,Th 6,06:00,Bảng F,JPN,Nhật Bản,SWE,Thụy Điển,scheduled,,,2026-06-26,2026-06-26 06:00:00
+37,16/06/2026,Th 3,02:00,Bảng G,BEL,Bỉ,EGY,Ai Cập,scheduled,,,2026-06-16,2026-06-16 02:00:00
+38,16/06/2026,Th 3,08:00,Bảng G,IRN,Iran,NZL,New Zealand,scheduled,,,2026-06-16,2026-06-16 08:00:00
+39,22/06/2026,Th 2,02:00,Bảng G,BEL,Bỉ,IRN,Iran,scheduled,,,2026-06-22,2026-06-22 02:00:00
+40,22/06/2026,Th 2,08:00,Bảng G,NZL,New Zealand,EGY,Ai Cập,scheduled,,,2026-06-22,2026-06-22 08:00:00
+41,27/06/2026,Th 7,10:00,Bảng G,NZL,New Zealand,BEL,Bỉ,scheduled,,,2026-06-27,2026-06-27 10:00:00
+42,27/06/2026,Th 7,10:00,Bảng G,EGY,Ai Cập,IRN,Iran,scheduled,,,2026-06-27,2026-06-27 10:00:00
+43,15/06/2026,Th 2,23:00,Bảng H,ESP,Tây Ban Nha,CPV,Cape Verde,scheduled,,,2026-06-15,2026-06-15 23:00:00
+44,16/06/2026,Th 3,05:00,Bảng H,SAU,Saudi Arabia,URY,Uruguay,scheduled,,,2026-06-16,2026-06-16 05:00:00
+45,21/06/2026,CN,23:00,Bảng H,ESP,Tây Ban Nha,SAU,Saudi Arabia,scheduled,,,2026-06-21,2026-06-21 23:00:00
+46,22/06/2026,Th 2,05:00,Bảng H,URY,Uruguay,CPV,Cape Verde,scheduled,,,2026-06-22,2026-06-22 05:00:00
+47,27/06/2026,Th 7,07:00,Bảng H,URY,Uruguay,ESP,Tây Ban Nha,scheduled,,,2026-06-27,2026-06-27 07:00:00
+48,27/06/2026,Th 7,07:00,Bảng H,CPV,Cape Verde,SAU,Saudi Arabia,scheduled,,,2026-06-27,2026-06-27 07:00:00
+49,17/06/2026,Th 4,02:00,Bảng I,FRA,Pháp,SEN,Senegal,scheduled,,,2026-06-17,2026-06-17 02:00:00
+50,17/06/2026,Th 4,05:00,Bảng I,IRQ,Iraq,NOR,Na Uy,scheduled,,,2026-06-17,2026-06-17 05:00:00
+51,23/06/2026,Th 3,04:00,Bảng I,FRA,Pháp,IRQ,Iraq,scheduled,,,2026-06-23,2026-06-23 04:00:00
+52,23/06/2026,Th 3,07:00,Bảng I,NOR,Na Uy,SEN,Senegal,scheduled,,,2026-06-23,2026-06-23 07:00:00
+53,27/06/2026,Th 7,02:00,Bảng I,NOR,Na Uy,FRA,Pháp,scheduled,,,2026-06-27,2026-06-27 02:00:00
+54,27/06/2026,Th 7,02:00,Bảng I,SEN,Senegal,IRQ,Iraq,scheduled,,,2026-06-27,2026-06-27 02:00:00
+55,17/06/2026,Th 4,08:00,Bảng J,ARG,Argentina,DZA,Algeria,scheduled,,,2026-06-17,2026-06-17 08:00:00
+56,17/06/2026,Th 4,11:00,Bảng J,AUT,Áo,JOR,Jordan,scheduled,,,2026-06-17,2026-06-17 11:00:00
+57,23/06/2026,Th 3,00:00,Bảng J,ARG,Argentina,AUT,Áo,scheduled,,,2026-06-23,2026-06-23 00:00:00
+58,23/06/2026,Th 3,10:00,Bảng J,JOR,Jordan,DZA,Algeria,scheduled,,,2026-06-23,2026-06-23 10:00:00
+59,28/06/2026,CN,09:00,Bảng J,DZA,Algeria,AUT,Áo,scheduled,,,2026-06-28,2026-06-28 09:00:00
+60,28/06/2026,CN,09:00,Bảng J,JOR,Jordan,ARG,Argentina,scheduled,,,2026-06-28,2026-06-28 09:00:00
+61,18/06/2026,Th 5,00:00,Bảng K,POR,Bồ Đào Nha,COD,CHDC Công Gô,scheduled,,,2026-06-18,2026-06-18 00:00:00
+62,18/06/2026,Th 5,09:00,Bảng K,UZB,Uzbekistan,COL,Colombia,scheduled,,,2026-06-18,2026-06-18 09:00:00
+63,24/06/2026,Th 4,00:00,Bảng K,POR,Bồ Đào Nha,UZB,Uzbekistan,scheduled,,,2026-06-24,2026-06-24 00:00:00
+64,24/06/2026,Th 4,09:00,Bảng K,COL,Colombia,COD,CHDC Công Gô,scheduled,,,2026-06-24,2026-06-24 09:00:00
+65,28/06/2026,CN,06:30,Bảng K,COL,Colombia,POR,Bồ Đào Nha,scheduled,,,2026-06-28,2026-06-28 06:30:00
+66,28/06/2026,CN,06:30,Bảng K,COD,CHDC Công Gô,UZB,Uzbekistan,scheduled,,,2026-06-28,2026-06-28 06:30:00
+67,18/06/2026,Th 5,03:00,Bảng L,ENG,Anh,CRO,Croatia,scheduled,,,2026-06-18,2026-06-18 03:00:00
+68,18/06/2026,Th 5,06:00,Bảng L,GHA,Ghana,PAN,Panama,scheduled,,,2026-06-18,2026-06-18 06:00:00
+69,24/06/2026,Th 4,03:00,Bảng L,ENG,Anh,GHA,Ghana,scheduled,,,2026-06-24,2026-06-24 03:00:00
+70,24/06/2026,Th 4,06:00,Bảng L,PAN,Panama,CRO,Croatia,scheduled,,,2026-06-24,2026-06-24 06:00:00
+71,28/06/2026,CN,04:00,Bảng L,CRO,Croatia,GHA,Ghana,scheduled,,,2026-06-28,2026-06-28 04:00:00
+72,28/06/2026,CN,04:00,Bảng L,PAN,Panama,ENG,Anh,scheduled,,,2026-06-28,2026-06-28 04:00:00

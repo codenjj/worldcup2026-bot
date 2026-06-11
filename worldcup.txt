@@ -1,0 +1,508 @@
+Th 6, 12/06/2026
+Bảng A_MEX Mexico 2_ZAF Nam Phi 0
+Kết thúc
+Th 6, 12/06/2026
+Bảng A
+_KOR
+Hàn Quốc
+_CZE
+Cộng hòa Séc
+09:00
+
+Th 5, 18/06/2026
+Bảng A
+_CZE
+Cộng hòa Séc
+_ZAF
+Nam Phi
+23:00
+Th 6, 19/06/2026
+Bảng A
+_MEX
+Mexico
+_KOR
+Hàn Quốc
+08:00
+Th 5, 25/06/2026
+Bảng A
+_ZAF
+Nam Phi
+_KOR
+Hàn Quốc
+08:00
+Th 5, 25/06/2026
+Bảng A
+_CZE Cộng hòa Séc
+_MEX Mexico
+08:00
+
+Th 7, 13/06/2026
+Bảng B
+_CAN
+Canada
+_BIH
+Bosnia Herze
+02:00
+CN, 14/06/2026
+Bảng B
+_QAT
+Qatar
+_SUI
+Thụy Sỹ
+02:00
+Th 6, 19/06/2026
+Bảng B
+_SUI
+Thụy Sỹ
+_BIH
+Bosnia Herze
+02:00
+Th 6, 19/06/2026
+Bảng B
+_CAN
+Canada
+_QAT
+Qatar
+05:00
+Th 5, 25/06/2026
+Bảng B
+_SUI
+Thụy Sỹ
+_CAN
+Canada
+02:00
+Th 5, 25/06/2026
+Bảng B
+_BIH
+Bosnia Herze
+_QAT
+Qatar
+02:00
+
+CN, 14/06/2026
+Bảng C
+_BRA
+Brazil
+_MAR
+Ma Rốc
+05:00
+CN, 14/06/2026
+Bảng C
+_HTI
+Haiti
+_SCT
+Scotland
+08:00
+Th 7, 20/06/2026
+Bảng C
+_SCT
+Scotland
+_MAR
+Ma Rốc
+05:00
+Th 7, 20/06/2026
+Bảng C
+_BRA
+Brazil
+_HTI
+Haiti
+07:30
+Th 5, 25/06/2026
+Bảng C
+_SCT
+Scotland
+_BRA
+Brazil
+05:00
+Th 5, 25/06/2026
+Bảng C
+_MAR
+Ma Rốc
+_HTI
+Haiti
+05:00
+Th 7, 13/06/2026
+Bảng D
+_USA
+Mỹ
+_PRY
+Paraguay
+08:00
+CN, 14/06/2026
+Bảng D
+_AUS
+Australia
+_TUR
+Thổ nhĩ kỳ
+11:00
+Th 7, 20/06/2026
+Bảng D
+_USA
+Mỹ
+_AUS
+Australia
+02:00
+Th 7, 20/06/2026
+Bảng D
+_TUR
+Thổ nhĩ kỳ
+_PRY
+Paraguay
+10:00
+Th 6, 26/06/2026
+Bảng D
+_PRY
+Paraguay
+_AUS
+Australia
+09:00
+Th 6, 26/06/2026
+Bảng D
+_TUR
+Thổ nhĩ kỳ
+_USA
+Mỹ
+09:00
+Th 2, 15/06/2026
+Bảng E
+_GER
+Đức
+_CUW
+Curacao
+00:00
+Th 2, 15/06/2026
+Bảng E
+_CIV
+Bờ biển ngà
+_ECU
+Ecuador
+06:00
+CN, 21/06/2026
+Bảng E
+_GER
+Đức
+_CIV
+Bờ biển ngà
+03:00
+CN, 21/06/2026
+Bảng E
+_ECU
+Ecuador
+_CUW
+Curacao
+07:00
+Th 6, 26/06/2026
+Bảng E
+_ECU
+Ecuador
+_GER
+Đức
+03:00
+Th 6, 26/06/2026
+Bảng E
+_CUW
+Curacao
+_CIV
+Bờ biển ngà
+03:00
+
+Th 2, 15/06/2026
+Bảng F
+_NLD
+Hà Lan
+_JPN
+Nhật Bản
+03:00
+Th 2, 15/06/2026
+Bảng F
+_SWE
+Thụy Điển
+_TUN
+Tunisia
+09:00
+CN, 21/06/2026
+Bảng F
+_NLD
+Hà Lan
+_SWE
+Thụy Điển
+00:00
+CN, 21/06/2026
+Bảng F
+_TUN
+Tunisia
+_JPN
+Nhật Bản
+11:00
+Th 6, 26/06/2026
+Bảng F
+_TUN
+Tunisia
+_NLD
+Hà Lan
+06:00
+Th 6, 26/06/2026
+Bảng F
+_JPN
+Nhật Bản
+_SWE
+Thụy Điển
+06:00
+
+Th 3, 16/06/2026
+Bảng G
+_BEL
+Bỉ
+_EGY
+Ai Cập
+02:00
+Th 3, 16/06/2026
+Bảng G
+_IRN
+Iran
+_NZL
+New Zealand
+08:00
+Th 2, 22/06/2026
+Bảng G
+_BEL
+Bỉ
+_IRN
+Iran
+02:00
+Th 2, 22/06/2026
+Bảng G
+_NZL
+New Zealand
+_EGY
+Ai Cập
+08:00
+Th 7, 27/06/2026
+Bảng G
+_NZL
+New Zealand
+_BEL
+Bỉ
+10:00
+Th 7, 27/06/2026
+Bảng G
+_EGY
+Ai Cập
+_IRN
+Iran
+10:00
+
+Th 2, 15/06/2026
+Bảng H
+_ESP
+Tây Ban Nha
+_CPV
+Cape Verde
+23:00
+Th 3, 16/06/2026
+Bảng H
+_SAU
+Saudi Arabia
+_URY
+Uruguay
+05:00
+CN, 21/06/2026
+Bảng H
+_ESP
+Tây Ban Nha
+_SAU
+Saudi Arabia
+23:00
+Th 2, 22/06/2026
+Bảng H
+_URY
+Uruguay
+_CPV
+Cape Verde
+05:00
+Th 7, 27/06/2026
+Bảng H
+_URY
+Uruguay
+_ESP
+Tây Ban Nha
+07:00
+Th 7, 27/06/2026
+Bảng H
+_CPV
+Cape Verde
+_SAU
+Saudi Arabia
+07:00
+
+Th 4, 17/06/2026
+Bảng I
+_FRA
+Pháp
+_SEN
+Senegal
+02:00
+Th 4, 17/06/2026
+Bảng I
+_IRQ
+Iraq
+_NOR
+Na Uy
+05:00
+Th 3, 23/06/2026
+Bảng I
+_FRA
+Pháp
+_IRQ
+Iraq
+04:00
+Th 3, 23/06/2026
+Bảng I
+_NOR
+Na Uy
+_SEN
+Senegal
+07:00
+Th 7, 27/06/2026
+Bảng I
+_NOR
+Na Uy
+_FRA
+Pháp
+02:00
+Th 7, 27/06/2026
+Bảng I
+_SEN
+Senegal
+_IRQ
+Iraq
+02:00
+
+Th 4, 17/06/2026
+Bảng J
+_ARG
+Argentina
+_DZA
+Algeria
+08:00
+Th 4, 17/06/2026
+Bảng J
+_AUT
+Áo
+_JOR
+Jordan
+11:00
+Th 3, 23/06/2026
+Bảng J
+_ARG
+Argentina
+_AUT
+Áo
+00:00
+Th 3, 23/06/2026
+Bảng J
+_JOR
+Jordan
+_DZA
+Algeria
+10:00
+CN, 28/06/2026
+Bảng J
+_DZA
+Algeria
+_AUT
+Áo
+09:00
+CN, 28/06/2026
+Bảng J
+_JOR
+Jordan
+_ARG
+Argentina
+09:00
+
+Th 5, 18/06/2026
+Bảng K
+_POR
+Bồ Đào Nha
+_COD
+CHDC Công Gô
+00:00
+Th 5, 18/06/2026
+Bảng K
+_UZB
+Uzbekistan
+_COL
+Colombia
+09:00
+Th 4, 24/06/2026
+Bảng K
+_POR
+Bồ Đào Nha
+_UZB
+Uzbekistan
+00:00
+Th 4, 24/06/2026
+Bảng K
+_COL
+Colombia
+_COD
+CHDC Công Gô
+09:00
+CN, 28/06/2026
+Bảng K
+_COL
+Colombia
+_POR
+Bồ Đào Nha
+06:30
+CN, 28/06/2026
+Bảng K
+_COD
+CHDC Công Gô
+_UZB
+Uzbekistan
+06:30
+
+Th 5, 18/06/2026
+Bảng L
+_ENG
+Anh
+_CRO
+Croatia
+03:00
+Th 5, 18/06/2026
+Bảng L
+_GHA
+Ghana
+_PAN
+Panama
+06:00
+Th 4, 24/06/2026
+Bảng L
+_ENG
+Anh
+_GHA
+Ghana
+03:00
+Th 4, 24/06/2026
+Bảng L
+_PAN
+Panama
+_CRO
+Croatia
+06:00
+CN, 28/06/2026
+Bảng L
+_CRO
+Croatia
+_GHA
+Ghana
+04:00
+CN, 28/06/2026
+Bảng L
+_PAN
+Panama
+_ENG
+Anh
+04:00
